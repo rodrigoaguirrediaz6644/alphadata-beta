@@ -1,3 +1,5 @@
 alphadata_ticker,date,columna,guardado,recibido
-HITES,2026-11-27,low,123.56,126.41
-HITES,2026-11-27,volume,300000.0,7962.0
+SONDA,2026-11-30,high,264.95,260.0
+SONDA,2026-11-30,low,258.0,260.0
+FORUS,2026-11-30,volume,10070.0,1690.0
+SONDA,2026-11-30,volume,2408796.0,1344.0
