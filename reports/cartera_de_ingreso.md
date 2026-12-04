@@ -1,6 +1,6 @@
 # Cartera de ingreso
 
-Lo que compra hoy el que entra, al cierre del 26-11-2026.
+Lo que compra hoy el que entra, al cierre del 03-12-2026.
 
 Se compra **la cartera vigente completa**, sin mirar si cada posición va
 arriba o abajo del precio de entrada del modelo y sin saltarse las que
@@ -37,47 +37,47 @@ pantalla de conversión de Trii el mismo día. **Difieren en 0,11%.**
 
 | acción | símbolo a operar | unidades | precio teórico | a gastar | residuo | en cartera hace | próxima salida | costo ida y vuelta |
 |---|---|---:|---:|---:|---:|---:|---|---:|
-| ILC | ILC | 40 | $ 23.200 | $ 928.000 | $ 9.500 | 57 días | por ranking, sin fecha | $ 3.313 · 0,36% |
-| ITAUCL | ITAUCL | 40 | $ 22.940 | $ 917.600 | $ 19.900 | 272 días | por ranking, sin fecha | $ 3.276 · 0,36% |
-| ECL | ECL | 472 | $ 1.986 | $ 937.392 | $ 108 | 149 días | por ranking, sin fecha | $ 3.346 · 0,36% |
-| CHILE | CHILE | 4.918 | $ 191 | $ 937.371 | $ 129 | 149 días | por ranking, sin fecha | $ 3.346 · 0,36% |
-| BSANTANDER | BSANTANDER | 11.363 | $ 82 | $ 937.448 | $ 52 | 118 días | por ranking, sin fecha | $ 3.347 · 0,36% |
-| ANDINA-B | ANDINA-B | 203 | $ 4.610 | $ 935.850 | $ 1.650 | 87 días | por ranking, sin fecha | $ 3.341 · 0,36% |
-| VAPORES | VAPORES | 19.820 | $ 47 | $ 937.486 | $ 14 | 57 días | por ranking, sin fecha | $ 3.347 · 0,36% |
-| QUINENCO | QUINENCO | 209 | $ 4.480 | $ 936.320 | $ 1.180 | 27 días | por ranking, sin fecha | $ 3.343 · 0,36% |
+| ILC | ILC | 37 | $ 25.300 | $ 936.100 | $ 1.400 | 64 días | por ranking, sin fecha | $ 3.342 · 0,36% |
+| ECL | ECL | 451 | $ 2.075 | $ 935.825 | $ 1.675 | 156 días | por ranking, sin fecha | $ 3.341 · 0,36% |
+| ITAUCL | ITAUCL | 40 | $ 23.264 | $ 930.560 | $ 6.940 | 279 días | por ranking, sin fecha | $ 3.322 · 0,36% |
+| BCI | BCI | 15 | $ 61.694 | $ 925.410 | $ 12.090 | 3 días | por ranking, sin fecha | $ 3.304 · 0,36% |
+| ENELCHILE | ENELCHILE | 10.838 | $ 86 | $ 937.487 | $ 13 | 3 días | por ranking, sin fecha | $ 3.347 · 0,36% |
+| ANDINA-B | ANDINA-B | 188 | $ 4.972 | $ 934.736 | $ 2.764 | 94 días | por ranking, sin fecha | $ 3.337 · 0,36% |
+| CHILE | CHILE | 4.896 | $ 191 | $ 937.339 | $ 161 | 156 días | por ranking, sin fecha | $ 3.346 · 0,36% |
+| VAPORES | VAPORES | 19.012 | $ 49 | $ 937.482 | $ 18 | 64 días | por ranking, sin fecha | $ 3.347 · 0,36% |
 
-Residuo de esta pieza: **$ 32.533**, que queda en su caja.
+Residuo de esta pieza: **$ 25.061**, que queda en su caja.
 
 ## Gamma-6
 
 | acción | símbolo a operar | unidades | precio teórico | a gastar | residuo | en cartera hace | próxima salida | costo ida y vuelta |
 |---|---|---:|---:|---:|---:|---:|---|---:|
-| MRK | MRKCL.SN | 8 | $ 144.856 | $ 1.158.852 | $ 91.148 | 118 días | por ranking, sin fecha | $ 4.137 · 0,36% |
-| CVX | CVXCL.SN | 5 | $ 217.816 | $ 1.089.082 | $ 160.918 | 57 días | por ranking, sin fecha | $ 3.888 · 0,36% |
-| PFE | PFECL.SN | 42 | $ 29.386 | $ 1.234.228 | $ 15.772 | 27 días | por ranking, sin fecha | $ 4.406 · 0,36% |
-| TGT | TGTCL.SN | 7 | $ 177.826 | $ 1.244.780 | $ 5.220 | 118 días | por ranking, sin fecha | $ 4.444 · 0,36% |
-| AAPL | AAPLCL.SN | 3 | $ 367.154 | $ 1.101.462 | $ 148.538 | 27 días | por ranking, sin fecha | $ 3.932 · 0,36% |
-| JNJ | JNJCL.SN | 4 | $ 282.857 | $ 1.131.427 | $ 118.573 | 27 días | por ranking, sin fecha | $ 4.039 · 0,36% |
+| TGT | TGTCL.SN | 6 | $ 179.703 | $ 1.078.218 | $ 171.782 | 125 días | por ranking, sin fecha | $ 3.849 · 0,36% |
+| V | VCL.SN | 2 | $ 439.509 | $ 879.018 | $ 370.982 | 3 días | por ranking, sin fecha | $ 3.138 · 0,36% |
+| WMT | WALMARTCL.SN | 9 | $ 128.728 | $ 1.158.556 | $ 91.444 | 3 días | por ranking, sin fecha | $ 4.136 · 0,36% |
+| CVX | CVXCL.SN | 5 | $ 216.859 | $ 1.084.295 | $ 165.705 | 64 días | por ranking, sin fecha | $ 3.871 · 0,36% |
+| DIS | DISCL.SN | 9 | $ 132.722 | $ 1.194.496 | $ 55.504 | 3 días | por ranking, sin fecha | $ 4.264 · 0,36% |
+| KO | KOCL.SN | 12 | $ 96.873 | $ 1.162.478 | $ 87.522 | 3 días | por ranking, sin fecha | $ 4.150 · 0,36% |
 
-Residuo de esta pieza: **$ 540.169**, que queda en su caja.
+Residuo de esta pieza: **$ 942.939**, que queda en su caja.
 
 ## Oro
 
 | acción | símbolo a operar | unidades | precio teórico | a gastar | residuo | en cartera hace | próxima salida | costo ida y vuelta |
 |---|---|---:|---:|---:|---:|---:|---|---:|
-| IAU | IAUCL.SN | 72 | $ 69.346 | $ 4.992.917 | $ 7.083 | 329 días | posición permanente | $ 17.825 · 0,36% |
+| IAU | IAUCL.SN | 69 | $ 71.779 | $ 4.952.756 | $ 47.244 | 336 días | posición permanente | $ 17.681 · 0,36% |
 
-Residuo de esta pieza: **$ 7.083**, que queda en su caja.
+Residuo de esta pieza: **$ 47.244**, que queda en su caja.
 
 ## Lo que va a cobrar la corredora el primer día
 
-Comprar las 15 posiciones cuesta **$ 34.665** en comisiones.
+Comprar las 15 posiciones cuesta **$ 33.888** en comisiones.
 
 | pieza | se invierte | comisión | tarifa |
 |---|---:|---:|---|
-| Delta-12 | $ 7.467.467 | $ 13.329 | 0,15% + IVA = 0,1785%, con mínimo de $999,99 |
-| Gamma-6 | $ 6.959.831 | $ 12.423 | 0,15% + IVA = 0,1785%, con mínimo de $999,99 |
-| Oro | $ 4.992.917 | $ 8.912 | 0,15% + IVA = 0,1785%, con mínimo de $999,99 |
+| Delta-12 | $ 7.474.939 | $ 13.343 | 0,15% + IVA = 0,1785%, con mínimo de $999,99 |
+| Gamma-6 | $ 6.557.061 | $ 11.704 | 0,15% + IVA = 0,1785%, con mínimo de $999,99 |
+| Oro | $ 4.952.756 | $ 8.841 | 0,15% + IVA = 0,1785%, con mínimo de $999,99 |
 
 **Ninguna posición paga el mínimo**: todas superan el umbral de $ 560.218, bajo el cual el mínimo sale más caro que el porcentual.
 
@@ -86,7 +86,7 @@ durante meses un 0,1% para los CDV, y una pantalla de orden real de IAUCL lo des
 al peso: $612.000 de valor, $1.092,42 de comisión, que es 0,1785% exacto.
 
 **Ojo con una cuenta fácil de hacer mal:** no es el 0,1785% de los $20 millones, porque
-la base no son $20 millones. El redondeo a unidades enteras deja $ 579.786 sin
+la base no son $20 millones. El redondeo a unidades enteras deja $ 1.015.244 sin
 invertir, y sobre lo que sí se invierte la cuenta da exacta.
 
 Este número es lo primero que se puede contrastar contra la boleta de la corredora, y
@@ -95,7 +95,7 @@ está mal y hay que corregirlo antes de que la diferencia se acumule.
 
 ## El residuo del redondeo
 
-Las acciones se transan por **unidades enteras, hacia abajo, residuo a la caja de la pieza**. De $ 20.000.000 de referencia se gastan $ 19.420.214 y quedan **$ 579.786** en caja, un 2,9%.
+Las acciones se transan por **unidades enteras, hacia abajo, residuo a la caja de la pieza**. De $ 20.000.000 de referencia se gastan $ 18.984.756 y quedan **$ 1.015.244** en caja, un 5,1%.
 
 **Los pesos efectivos del primer día no van a calzar con los de referencia, y eso
 es esperado, no un error.** Cuanto más caro el instrumento, mayor el residuo: una
