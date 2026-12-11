@@ -36,9 +36,9 @@
       "open_return": null,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.10000000000000002,
+      "peso_real": 0.1,
       "caduca": "2026-11-24",
-      "dias_para_caducar": -9,
+      "dias_para_caducar": -16,
       "monto_clp": 0.0
     }
   ],
@@ -48,11 +48,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-09-30",
       "entry_price": 24867.0,
-      "current_price": 25300.0,
-      "open_return": 0.01741263521936709,
+      "current_price": 25728.0,
+      "open_return": 0.03462420074797934,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.12652343126609064,
+      "peso_real": 0.13008055779707833,
       "monto_clp": 937500.0
     },
     {
@@ -60,11 +60,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-06-30",
       "entry_price": 1800.0,
-      "current_price": 2075.0,
-      "open_return": 0.15277777777777768,
+      "current_price": 2094.0,
+      "open_return": 0.16333333333333333,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.12651469441186508,
+      "peso_real": 0.1290789638250471,
       "monto_clp": 937500.0
     },
     {
@@ -72,11 +72,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-02-27",
       "entry_price": 20900.0,
-      "current_price": 23264.0,
-      "open_return": 0.18178503318383843,
+      "current_price": 22700.0,
+      "open_return": 0.1531344675581643,
       "con_dividendo": false,
       "dividendos_clp": 1187.2706,
-      "peso_real": 0.1213577032404978,
+      "peso_real": 0.11971945743688038,
       "monto_clp": 937500.0
     },
     {
@@ -84,11 +84,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-11-30",
       "entry_price": 63778.0,
-      "current_price": 61694.0,
-      "open_return": -0.03267584433503712,
+      "current_price": 60450.0,
+      "open_return": -0.05218100285364857,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.11984463756181866,
+      "peso_real": 0.11872109832862643,
       "monto_clp": 937500.0
     },
     {
@@ -96,11 +96,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-11-30",
       "entry_price": 83.3,
-      "current_price": 86.5,
-      "open_return": 0.038415366146458574,
+      "current_price": 85.4,
+      "open_return": 0.025210084033613578,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.12865233692928565,
+      "peso_real": 0.12841488465678041,
       "monto_clp": 937500.0
     },
     {
@@ -108,11 +108,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-08-31",
       "entry_price": 4530.0,
-      "current_price": 4972.0,
-      "open_return": 0.10682991498911254,
+      "current_price": 4735.0,
+      "open_return": 0.054070725557813226,
       "con_dividendo": false,
       "dividendos_clp": 40.15,
-      "peso_real": 0.12886939710352288,
+      "peso_real": 0.12407794255973106,
       "monto_clp": 937500.0
     },
     {
@@ -120,11 +120,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-06-30",
       "entry_price": 180.5,
-      "current_price": 191.45,
-      "open_return": 0.06066481994459827,
+      "current_price": 190.18,
+      "open_return": 0.05362880886426602,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.11921644627762676,
+      "peso_real": 0.11972960991084595,
       "monto_clp": 937500.0
     },
     {
@@ -132,11 +132,11 @@
       "target_weight": 0.125,
       "opened_at": "2026-09-30",
       "entry_price": 50.9,
-      "current_price": 49.31,
-      "open_return": -0.03123772102161093,
+      "current_price": 49.21,
+      "open_return": -0.03320235756385059,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.12902135320929253,
+      "peso_real": 0.13017748548501037,
       "monto_clp": 937500.0
     }
   ],
@@ -146,11 +146,11 @@
       "target_weight": 0.16666666666666666,
       "opened_at": "2026-07-31",
       "entry_price": 133660.4778176574,
-      "current_price": 179703.01339010615,
-      "open_return": 0.36433304064896044,
+      "current_price": 168745.179629419,
+      "open_return": 0.2811394738210642,
       "con_dividendo": true,
       "dividendos_clp": null,
-      "peso_real": 0.17126381986812547,
+      "peso_real": 0.16228718496781175,
       "monto_clp": 1250000.0
     },
     {
@@ -158,23 +158,23 @@
       "target_weight": 0.16666666666666666,
       "opened_at": "2026-11-30",
       "entry_price": 431843.5997772217,
-      "current_price": 439508.9325401243,
-      "open_return": 0.017750252097882058,
+      "current_price": 440308.42179208994,
+      "open_return": 0.019601591917154826,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.16704926373509998,
+      "peso_real": 0.16887930651944916,
       "monto_clp": 1250000.0
     },
     {
       "ticker": "WMT",
       "target_weight": 0.16666666666666666,
       "opened_at": "2026-11-30",
-      "entry_price": 130968.21633091383,
-      "current_price": 128728.43628905946,
-      "open_return": -0.017101706846149423,
+      "entry_price": 130968.21633091384,
+      "current_price": 127456.35522608647,
+      "open_return": -0.026814605888454968,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.16132880916451592,
+      "peso_real": 0.1611912689969284,
       "monto_clp": 1250000.0
     },
     {
@@ -182,11 +182,11 @@
       "target_weight": 0.16666666666666666,
       "opened_at": "2026-09-30",
       "entry_price": 198696.3365325928,
-      "current_price": 216859.00439879764,
-      "open_return": 0.10047247806249926,
+      "current_price": 214861.424724292,
+      "open_return": 0.09033556232489892,
       "con_dividendo": true,
       "dividendos_clp": null,
-      "peso_real": 0.16670286596590703,
+      "peso_real": 0.1666735335466428,
       "monto_clp": 1250000.0
     },
     {
@@ -194,11 +194,11 @@
       "target_weight": 0.16666666666666666,
       "opened_at": "2026-11-30",
       "entry_price": 129517.82370587625,
-      "current_price": 132721.83260397334,
-      "open_return": 0.02473797664615729,
+      "current_price": 135423.65663852543,
+      "open_return": 0.04559861155527756,
       "con_dividendo": false,
       "dividendos_clp": null,
-      "peso_real": 0.1681961995757612,
+      "peso_real": 0.1731852615933359,
       "monto_clp": 1250000.0
     },
     {
@@ -206,11 +206,11 @@
       "target_weight": 0.16666666666666666,
       "opened_at": "2026-11-30",
       "entry_price": 96632.24726981296,
-      "current_price": 96873.15056254575,
-      "open_return": 0.008061799419290416,
+      "current_price": 97346.29804161377,
+      "open_return": 0.012985371083578112,
       "con_dividendo": true,
       "dividendos_clp": null,
-      "peso_real": 0.16545904169059053,
+      "peso_real": 0.1677834443758318,
       "monto_clp": 1250000.0
     }
   ],
@@ -220,21 +220,21 @@
       "target_weight": 1.0,
       "opened_at": "2026-01-01",
       "entry_price": 73374.63739833981,
-      "current_price": 71779.07235433348,
-      "open_return": -0.021745457293972703,
+      "current_price": 70928.40511663817,
+      "open_return": -0.03333893520211095,
       "con_dividendo": false,
       "dividendos_clp": null,
       "peso_real": 1.0,
       "monto_clp": 5000000.0
     }
   ],
-  "valuation_date": "2026-12-03",
+  "valuation_date": "2026-12-10",
   "nav": {
-    "Sigma-6": 98.0212946477238,
-    "Delta-12": 98.00645557798275,
-    "Gamma-6": 93.409128085603,
-    "Oro": 92.88486767561085,
-    "Mercado chileno": 98.27708662119149
+    "Sigma-6": 98.00141606434362,
+    "Delta-12": 96.93599049249,
+    "Gamma-6": 92.58385081166804,
+    "Oro": 91.78407170238822,
+    "Mercado chileno": 97.27670490232032
   },
   "reinicio": {
     "fecha": "2026-09-16",
@@ -249,10 +249,10 @@
     "uploaded_files": 0,
     "history_rows": 1108
   },
-  "last_run_utc": "2026-12-04T20:38:21.249513+00:00",
+  "last_run_utc": "2026-12-11T20:38:33.056353+00:00",
   "entry_dates_version": 3,
   "delta_last_period": "2026-11",
   "gamma_last_period": "2026-11",
   "vigencia_detenida": true,
-  "dias_sin_recomendaciones": 134
+  "dias_sin_recomendaciones": 141
 }
