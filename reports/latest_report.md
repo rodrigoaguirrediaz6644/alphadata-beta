@@ -1,8 +1,8 @@
 # AlphaData — informe semanal
 
-**Fecha:** 10-12-2026
+**Fecha:** 17-12-2026
 
-**Cómo va tu dinero este año: +16,4%.** Invirtiendo en AlphaData desde el 01 de Enero del 2026 al día de hoy.
+**Cómo va tu dinero este año: +15,0%.** Invirtiendo en AlphaData desde el 01 de Enero del 2026 al día de hoy.
 
 ## Cambios en las estrategias
 
@@ -12,10 +12,10 @@
 
 ## Desempeño separado por estrategia
 
-- Delta12: +17,1% desde el 01-01-2026; +214,6% en los últimos 5 años; máximo retroceso en 5 años -15,0%.
-- Gamma6: +26,7% desde el 01-01-2026; +161,6% en los últimos 5 años; máximo retroceso en 5 años -26,9%.
-- Oro: -2,9% desde el 01-01-2026; +153,6% en los últimos 5 años; máximo retroceso en 5 años -24,9%.
-- AlphaData: +16,4% desde el 01-01-2026; +192,3% en los últimos 5 años; máximo retroceso en 5 años -14,2%.
+- Delta12: +18,9% desde el 01-01-2026; +225,7% en los últimos 5 años; máximo retroceso en 5 años -15,0%.
+- Gamma6: +21,0% desde el 01-01-2026; +156,3% en los últimos 5 años; máximo retroceso en 5 años -26,9%.
+- Oro: -3,4% desde el 01-01-2026; +144,3% en los últimos 5 años; máximo retroceso en 5 años -24,9%.
+- AlphaData: +15,0% desde el 01-01-2026; +191,1% en los últimos 5 años; máximo retroceso en 5 años -14,2%.
 
 ## Estrategia Ahorro Generacional
 
@@ -24,9 +24,9 @@ Estrategia diseñada para ahorro en la cuenta 2 de la AFP. Consiste en cambiar l
 La estrategia está en el Fondo E, sin cambios desde el 03-11-2026.
 
 **Evolución**
-- Fondo A: +11,1% desde el 01-01-2026; +52,7% últimos 5 años; +160,9% últimos 10 años.
-- Fondo E: -4,8% desde el 01-01-2026; +40,9% últimos 5 años; +72,3% últimos 10 años.
-- Ahorro Generacional: +6,8% desde el 01-01-2026; +81,3% últimos 5 años; +228,2% últimos 10 años.
+- Fondo A: +9,8% desde el 01-01-2026; +52,2% últimos 5 años; +158,8% últimos 10 años.
+- Fondo E: -4,1% desde el 01-01-2026; +43,6% últimos 5 años; +72,8% últimos 10 años.
+- Ahorro Generacional: +7,6% desde el 01-01-2026; +84,2% últimos 5 años; +229,3% últimos 10 años.
 
 **Últimos 4 cambios**
 - 03-11-2026: De Fondo A a Fondo E
