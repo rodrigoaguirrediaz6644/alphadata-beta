@@ -1,12 +1,12 @@
 {
-  "ejecutada_utc": "2026-12-30T23:02:47+00:00",
+  "ejecutada_utc": "2026-12-31T23:02:34+00:00",
   "ruedas": [
     "2026-12-28",
     "2026-12-29",
     "2026-12-30"
   ],
   "leidos": 40,
-  "agregados": 37,
+  "agregados": 0,
   "incidencias": [],
   "ruedas_sin_cierre_local": [
     "2026-09-18",
